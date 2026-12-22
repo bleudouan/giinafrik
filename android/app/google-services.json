@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "198369763393",
+    "project_id": "giinafrik",
+    "storage_bucket": "giinafrik.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:198369763393:android:d43c36963d1fa722c9e6c0",
+        "android_client_info": {
+          "package_name": "com.bleudouan.giinafrik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOq9hK8Fc9ytZqhub-7tS3VJqGwkSD8bM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
